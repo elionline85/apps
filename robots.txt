@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elionline85.github.io/apps/sitemap.xml
